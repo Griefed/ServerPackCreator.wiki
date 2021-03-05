@@ -1,4 +1,4 @@
-# MacOS
+# macOS
 (By user [whitebear60](https://github.com/whitebear60))
 
 1. Download the latest version of ServerPackCreator from the Releases page: https://github.com/Griefed/ServerPackCreator/releases
