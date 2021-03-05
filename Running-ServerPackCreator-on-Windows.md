@@ -1,3 +1,5 @@
+# Windows
+
 1. Download the latest version of ServerPackCreator from the Releases page: https://github.com/Griefed/ServerPackCreator/releases
 
 2. Copy the .jar file to the partent directory of your modpack. Example:
