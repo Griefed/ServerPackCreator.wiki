@@ -13,7 +13,7 @@
 This will generate the default files of ServerpackCreator and tell you to customize these files before running again. Example for the directory above:
 ```console
 .
-├── creator.conf
+├── serverpackcreator.conf
 ├── logs
 │   ├── action.log
 │   └── error.log
@@ -48,7 +48,7 @@ start-fabric.sh | Fabric server start script for linux systems. See [start-fabri
 start-forge.bat | Forge server start script for windows systems. See [start-forge.bat](https://github.com/Griefed/ServerPackCreator/blob/main/src/main/resources/server_files/start-forge.bat).
 start-forge.sh | Forge server start script for linux systems. See [start-forge.sh](https://github.com/Griefed/ServerPackCreator/blob/main/src/main/resources/server_files/start-forge.sh).
 
-The creator.conf file allows you to customize a couple of different things:
+The serverpackcreator.conf file allows you to customize a couple of different things:
 
 Variable | Description
 -------- | -----------
@@ -84,7 +84,7 @@ Enjoy!
 Files after successfully running SPC:
 ```console
 .
-├── creator.conf
+├── serverpackcreator.conf
 ├── logs
 │   ├── action.log
 │   ├── action.log.1
