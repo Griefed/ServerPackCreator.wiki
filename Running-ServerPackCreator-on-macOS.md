@@ -16,7 +16,7 @@
 This will generate the default files of ServerpackCreator and tell you to customize these files before running again. Example for the directory above:
 ```console
 .
-├── creator.conf
+├── serverpackcreator.conf
 ├── logs
 │   ├── action.log
 │   └── error.log
@@ -43,7 +43,7 @@ This will generate the default files of ServerpackCreator and tell you to custom
 ```
 File | Description
 ---- | ----
-serverpackcreator.conf | Configuration file for customization. See [creator.conf](https://github.com/Griefed/ServerPackCreator/blob/main/src/main/resources/serverpackcreator.conf).
+serverpackcreator.conf | Configuration file for customization. See [serverpackcreator.conf](https://github.com/Griefed/ServerPackCreator/blob/main/src/main/resources/serverpackcreator.conf).
 server.properties | Configuration file for the Minecraft server. See [server.properties](https://github.com/Griefed/ServerPackCreator/blob/main/src/main/resources/server_files/server.properties).
 server-icon.png | Icon which is displayed in the server browser in Minecraft. See [server-icon.png](https://github.com/Griefed/ServerPackCreator/blob/main/src/main/resources/server_files/server-icon.png).
 start-fabric.bat | Fabric server start script for Windows systems. See [start-fabric.bat](https://github.com/Griefed/ServerPackCreator/blob/main/src/main/resources/server_files/start-fabric.bat).
@@ -51,7 +51,7 @@ start-fabric.sh | Fabric server start script for *Nix systems. See [start-fabric
 start-forge.bat | Forge server start script for Windows systems. See [start-forge.bat](https://github.com/Griefed/ServerPackCreator/blob/main/src/main/resources/server_files/start-forge.bat).
 start-forge.sh | Forge server start script for *Nix systems. See [start-forge.sh](https://github.com/Griefed/ServerPackCreator/blob/main/src/main/resources/server_files/start-forge.sh).
  
-The creator.conf file allows you to customize a couple of different things:
+The serverpackcreator.conf file allows you to customize a couple of different things:
  
 Variable | Description
 -------- | -----------
@@ -87,7 +87,7 @@ Enjoy!
 Files after successfully running SPC:
 ```console
 .
-├── creator.conf
+├── serverpackcreator.conf
 ├── logs
 │   ├── action.log
 │   ├── action.log.1
