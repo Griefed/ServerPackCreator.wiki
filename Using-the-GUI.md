@@ -1,4 +1,5 @@
-You wanted to create a server pack for your modpack, right?
+You want to create a server pack for your modpack, right?
+
 There's a couple things you need to do in order to create a server pack for your modpack:
 
 **1:** Find out whether any mod in your modpack is a clientside-only mod. Those are often mods which only add things to Minecraft which are of a graphical nature, like UI stuff. You need to know whether any mod in your modpack is a clientside-only mod, because having clientside-only mods in your server pack could crash your server unexpectedly.
