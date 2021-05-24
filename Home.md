@@ -7,3 +7,5 @@
 #### For a quick start guide on creating a server pack using the GUI, in the most simplest form: [Using the GUI](https://github.com/Griefed/ServerPackCreator/wiki/Using-the-GUI)
 
 #### If you want to contribute to ServerPackCreator, see [CONTRIBUTING](https://github.com/Griefed/ServerPackCreator/blob/main/CONTRIBUTING.md)
+
+#### For a list of known issues, see [Known Issues](https://github.com/Griefed/ServerPackCreator/issues/55)
