@@ -1,0 +1,1 @@
+A dedicated help-site is available at https://help.serverpackcreator.de/help-topic.html
